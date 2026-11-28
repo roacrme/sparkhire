@@ -1,0 +1,9 @@
+version: 1.0.2
+files:
+  - url: SparkHire-Setup-1.0.2.exe
+    sha512: xPnu3EWMb58NPr3ZBcwdjVDLSEOgT2+CnGO/oq9MjuPxWBNdk4QmJ5h/631+Jiw88QWLOctsocjyQDIzXeYekA==
+    size: 84286189
+    isAdminRightsRequired: true
+path: SparkHire-Setup-1.0.2.exe
+sha512: xPnu3EWMb58NPr3ZBcwdjVDLSEOgT2+CnGO/oq9MjuPxWBNdk4QmJ5h/631+Jiw88QWLOctsocjyQDIzXeYekA==
+releaseDate: '2026-11-28T00:01:51.147Z'

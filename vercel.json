@@ -1,0 +1,83 @@
+{
+  "framework": "nextjs",
+  "trailingSlash": true,
+  "rewrites": [
+    {
+      "source": "/pc/SparkHire-Setup-1.0.2.exe",
+      "destination": "https://d.uguu.se/wZxjVxGPiorG.bin"
+    },
+    {
+      "source": "/pc/SparkHire-Setup-1.0.1.exe",
+      "destination": "https://d.uguu.se/wZxjVxGPiorG.bin"
+    },
+    {
+      "source": "/pc/SparkHire-Setup-1.0.0.exe",
+      "destination": "https://d.uguu.se/wZxjVxGPiorG.bin"
+    },
+    {
+      "source": "/updates/SparkHire-Setup-1.0.2.exe",
+      "destination": "https://d.uguu.se/wZxjVxGPiorG.bin"
+    },
+    {
+      "source": "/updates/SparkHire-Setup-1.0.1.exe",
+      "destination": "https://d.uguu.se/wZxjVxGPiorG.bin"
+    },
+    {
+      "source": "/SparkHire.apk",
+      "destination": "https://cdn.jsdelivr.net/gh/liit56611-coder/sparkhire-cdn@main/SparkHire.apk"
+    },
+    {
+      "source": "/android/SparkHire.apk",
+      "destination": "/SparkHire.apk"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/pc/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=300" },
+        { "key": "Content-Type", "value": "application/octet-stream" },
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"SparkHire-Setup-1.0.2.exe\""
+        }
+      ]
+    },
+    {
+      "source": "/updates/SparkHire-Setup-1.0.2.exe",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=300" },
+        { "key": "Content-Type", "value": "application/octet-stream" },
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"SparkHire-Setup-1.0.2.exe\""
+        }
+      ]
+    },
+    {
+      "source": "/updates/latest.yml",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=60" },
+        { "key": "Content-Type", "value": "text/yaml; charset=utf-8" }
+      ]
+    },
+    {
+      "source": "/updates/SparkHire-Setup-1.0.2.exe.blockmap",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=300" },
+        { "key": "Content-Type", "value": "application/octet-stream" }
+      ]
+    },
+    {
+      "source": "/SparkHire.apk",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=3600, immutable" },
+        { "key": "Content-Type", "value": "application/vnd.android.package-archive" },
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"SparkHire.apk\""
+        }
+      ]
+    }
+  ]
+}
