@@ -24,11 +24,11 @@
     },
     {
       "source": "/SparkHire.apk",
-      "destination": "https://cdn.jsdelivr.net/gh/liit56611-coder/sparkhire-cdn@main/SparkHire.apk"
+      "destination": "https://files.catbox.moe/zlegp1.apk"
     },
     {
       "source": "/android/SparkHire.apk",
-      "destination": "/SparkHire.apk"
+      "destination": "https://files.catbox.moe/zlegp1.apk"
     }
   ],
   "headers": [
