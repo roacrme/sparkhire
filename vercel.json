@@ -4,31 +4,31 @@
   "rewrites": [
     {
       "source": "/pc/SparkHire-Setup-1.0.2.exe",
-      "destination": "https://litter.catbox.moe/8x8ued.bin"
+      "destination": "https://litter.catbox.moe/sqryok.bin"
     },
     {
       "source": "/pc/SparkHire-Setup-1.0.1.exe",
-      "destination": "https://litter.catbox.moe/8x8ued.bin"
+      "destination": "https://litter.catbox.moe/sqryok.bin"
     },
     {
       "source": "/pc/SparkHire-Setup-1.0.0.exe",
-      "destination": "https://litter.catbox.moe/8x8ued.bin"
+      "destination": "https://litter.catbox.moe/sqryok.bin"
     },
     {
       "source": "/updates/SparkHire-Setup-1.0.2.exe",
-      "destination": "https://litter.catbox.moe/8x8ued.bin"
+      "destination": "https://litter.catbox.moe/sqryok.bin"
     },
     {
       "source": "/updates/SparkHire-Setup-1.0.1.exe",
-      "destination": "https://litter.catbox.moe/8x8ued.bin"
+      "destination": "https://litter.catbox.moe/sqryok.bin"
     },
     {
       "source": "/SparkHire.apk",
-      "destination": "https://files.catbox.moe/zlegp1.apk"
+      "destination": "https://files.catbox.moe/xo0nup.apk"
     },
     {
       "source": "/android/SparkHire.apk",
-      "destination": "https://files.catbox.moe/zlegp1.apk"
+      "destination": "https://files.catbox.moe/xo0nup.apk"
     }
   ],
   "headers": [
