@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { TrackedDownload } from "@/components/TrackedDownload";
 import {
@@ -38,6 +39,20 @@ export default function DownloadPage() {
         Pick your device. Windows gets the official Setup.exe. Android gets the official APK. Same
         binaries we ship — mining addresses and pool settings are not modified.
       </p>
+
+      <div className="mt-8 flex items-center gap-4">
+        <Image
+          src="/icon-512.png"
+          alt="SparkHire app icon"
+          width={72}
+          height={72}
+          className="rounded-[18px] border border-[var(--line)]"
+          priority
+        />
+        <p className="muted max-w-xl text-[1.02rem] leading-relaxed">
+          Desktop shortcut and Android launcher both use this SparkHire logo.
+        </p>
+      </div>
 
       <div className="mt-10 grid gap-5 sm:mt-14 sm:gap-6 lg:grid-cols-2">
         <article className="download-card">

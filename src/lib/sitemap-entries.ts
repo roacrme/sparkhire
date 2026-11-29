@@ -23,6 +23,7 @@ export const SITEMAP_BRAND_IMAGES = [
   asset("/og.jpg"),
   asset("/brand-logo.png"),
   asset("/logo.png"),
+  asset("/icon-512.png"),
 ] as const;
 
 /**
@@ -32,7 +33,7 @@ export const SITEMAP_BRAND_IMAGES = [
 export const SITEMAP_ENTRIES: SitemapEntry[] = [
   {
     path: "/",
-    lastModified: "2026-11-28",
+    lastModified: "2026-11-29",
     changeFrequency: "weekly",
     priority: 1,
     images: [...SITEMAP_BRAND_IMAGES],
@@ -42,7 +43,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
     lastModified: "2026-11-29",
     changeFrequency: "daily",
     priority: 0.98,
-    images: [asset("/og.jpg"), asset("/brand-logo.png")],
+    images: [asset("/og.jpg"), asset("/brand-logo.png"), asset("/icon-512.png")],
   },
   {
     path: "/sparkvault/",
