@@ -123,6 +123,24 @@ export default function PressPage() {
                 </a>
               </li>
               <li>
+                robots.txt:{" "}
+                <a className="underline" href={`${SITE_URL}/robots.txt`}>
+                  {SITE_URL}/robots.txt
+                </a>
+              </li>
+              <li>
+                llms.txt:{" "}
+                <a className="underline" href={`${SITE_URL}/llms.txt`}>
+                  {SITE_URL}/llms.txt
+                </a>
+              </li>
+              <li>
+                llms-full.txt:{" "}
+                <a className="underline" href={`${SITE_URL}/llms-full.txt`}>
+                  {SITE_URL}/llms-full.txt
+                </a>
+              </li>
+              <li>
                 Logo:{" "}
                 <a className="underline" href={`${SITE_URL}/brand-logo.png`}>
                   {SITE_URL}/brand-logo.png

@@ -7,7 +7,8 @@
     "build": "next build",
     "export": "next build",
     "start": "npx --yes serve out",
-    "lint": "next lint"
+    "lint": "next lint",
+    "validate:sitemap": "node scripts/validate-sitemap.mjs"
   },
   "dependencies": {
     "@fontsource/newsreader": "^5.3.0",

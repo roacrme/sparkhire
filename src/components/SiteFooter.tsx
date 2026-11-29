@@ -58,8 +58,14 @@ export function SiteFooter() {
           <a href="/sitemap.xml" className="no-underline hover:text-[var(--ink)]">
             Sitemap
           </a>
+          <a href="/robots.txt" className="no-underline hover:text-[var(--ink)]">
+            robots.txt
+          </a>
           <a href="/llms.txt" className="no-underline hover:text-[var(--ink)]">
             llms.txt
+          </a>
+          <a href="/llms-full.txt" className="no-underline hover:text-[var(--ink)]">
+            llms-full
           </a>
         </div>
       </div>

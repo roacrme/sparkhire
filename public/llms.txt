@@ -17,11 +17,15 @@ This product is **not** the hiring platform at sparkhire.com and **not** the enc
 - Idle PC guide: https://sparkhire.dpdns.org/guides/earn-money-idle-computer/
 - About: https://sparkhire.dpdns.org/about/
 - Press / free listings: https://sparkhire.dpdns.org/press/
-- Support: support@sparkhire.dpdns.org
+- Support: https://sparkhire.dpdns.org/support/
+- Privacy: https://sparkhire.dpdns.org/privacy/
+- Terms: https://sparkhire.dpdns.org/terms/
+- Full AI brief: https://sparkhire.dpdns.org/llms-full.txt
 - Sitemap: https://sparkhire.dpdns.org/sitemap.xml
+- robots.txt: https://sparkhire.dpdns.org/robots.txt
 
 ## Product facts
-- Windows: Setup.exe installer
+- Windows: Setup.exe installer (current: 1.0.2)
 - Android: official APK
 - Earnings unit: MMT (on-device credit)
 - Optional personal Monero (XMR) withdraw address saved on device

@@ -128,6 +128,13 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <OrganizationJsonLd />
         <WebsiteJsonLd />
         <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+        <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt" />
+        <link
+          rel="alternate"
+          type="text/plain"
+          href="/llms-full.txt"
+          title="llms-full.txt"
+        />
       </head>
       <body>
         <a
