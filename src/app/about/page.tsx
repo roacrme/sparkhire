@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About SparkHire by SparkVault",
@@ -12,6 +13,12 @@ export const metadata: Metadata = {
     "SparkVault USB",
   ],
   alternates: { canonical: "/about/" },
+  openGraph: {
+    url: `${SITE_URL}/about/`,
+    title: "About SparkHire by SparkVault",
+    description:
+      "Earn MMT for idle PC/phone time with SparkHire — USB vault by SparkVault. Not the hiring site sparkhire.com.",
+  },
 };
 
 export default function AboutPage() {

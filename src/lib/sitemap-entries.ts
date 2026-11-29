@@ -39,7 +39,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/download/",
-    lastModified: "2026-11-28",
+    lastModified: "2026-11-29",
     changeFrequency: "daily",
     priority: 0.98,
     images: [asset("/og.jpg"), asset("/brand-logo.png")],
@@ -60,7 +60,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/about/",
-    lastModified: "2026-11-21",
+    lastModified: "2026-11-29",
     changeFrequency: "monthly",
     priority: 0.78,
     images: [asset("/brand-logo.png")],
@@ -74,19 +74,19 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   },
   {
     path: "/support/",
-    lastModified: "2026-11-20",
+    lastModified: "2026-11-29",
     changeFrequency: "monthly",
     priority: 0.68,
   },
   {
     path: "/privacy/",
-    lastModified: "2026-11-18",
+    lastModified: "2026-11-29",
     changeFrequency: "yearly",
     priority: 0.3,
   },
   {
     path: "/terms/",
-    lastModified: "2026-11-18",
+    lastModified: "2026-11-29",
     changeFrequency: "yearly",
     priority: 0.3,
   },

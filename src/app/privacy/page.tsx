@@ -1,9 +1,15 @@
 import type { Metadata } from "next";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Privacy",
   description: "How SparkHire keeps preferences, backups, and wallet details on your devices.",
   alternates: { canonical: "/privacy/" },
+  openGraph: {
+    url: `${SITE_URL}/privacy/`,
+    title: "Privacy · SparkHire",
+    description: "How SparkHire keeps preferences, backups, and wallet details on your devices.",
+  },
 };
 
 export default function PrivacyPage() {

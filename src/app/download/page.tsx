@@ -6,6 +6,7 @@ import {
   DOWNLOAD_APK_URL,
   DOWNLOAD_EXE_MIRROR,
   DOWNLOAD_EXE_URL,
+  SITE_URL,
 } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -13,6 +14,12 @@ export const metadata: Metadata = {
   description:
     "Download SparkHire Setup.exe for Windows 10/11 or the official Android APK. Install once, press Start, and earn MMT for idle time you choose to share.",
   alternates: { canonical: "/download/" },
+  openGraph: {
+    url: `${SITE_URL}/download/`,
+    title: "Download SparkHire for Windows & Android",
+    description:
+      "Get Setup.exe or the official Android APK. Press Start to earn MMT for idle time you choose to share.",
+  },
   keywords: [
     "download SparkHire",
     "SparkHire Setup.exe",

@@ -1,9 +1,15 @@
 import type { Metadata } from "next";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Terms",
   description: "Terms of use for SparkHire apps and this website.",
   alternates: { canonical: "/terms/" },
+  openGraph: {
+    url: `${SITE_URL}/terms/`,
+    title: "Terms of use · SparkHire",
+    description: "Terms of use for SparkHire apps and this website.",
+  },
 };
 
 export default function TermsPage() {

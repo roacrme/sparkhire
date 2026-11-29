@@ -1,12 +1,19 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SUPPORT_EMAIL, SUPPORT_MAILTO } from "@/lib/contact";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Support",
   description:
     "Help with SparkHire Setup.exe, the Android APK, tray behavior, MMT credit, wallets, backups, and password recovery.",
   alternates: { canonical: "/support/" },
+  openGraph: {
+    url: `${SITE_URL}/support/`,
+    title: "SparkHire Support",
+    description:
+      "Help with Setup.exe, Android APK, tray behavior, MMT credit, wallets, backups, and password recovery.",
+  },
 };
 
 const items = [

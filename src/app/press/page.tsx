@@ -8,6 +8,12 @@ export const metadata: Metadata = {
   description:
     "Official SparkHire / SparkVault one-liners, logos, and free directory links so people can find us when they search our names.",
   alternates: { canonical: "/press/" },
+  openGraph: {
+    url: `${SITE_URL}/press/`,
+    title: "Press kit & free listing links",
+    description:
+      "Official SparkHire / SparkVault one-liners, logos, sitemap, and free directory links.",
+  },
 };
 
 const freeListings = [
